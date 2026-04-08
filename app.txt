@@ -1,0 +1,5 @@
+A equipe precisa organizar o código-fonte, registrar alterações, trabalhar em equipe e evitar perda de
+versões.
+
+Aplicar ferramentas de controle de versões para gerenciar código-fonte, garantindo organização,
+rastreabilidade e trabalho colaborativo em projetos de software.
